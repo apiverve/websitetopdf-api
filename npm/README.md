@@ -62,7 +62,7 @@ var query = {
   "marginLeft": 0.4,
   "marginRight": 0.4,
   "landscape": false,
-  "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+  "url": "https://example.com"
 };
 
 api.execute(query, function (error, data) {
@@ -87,7 +87,7 @@ var query = {
   "marginLeft": 0.4,
   "marginRight": 0.4,
   "landscape": false,
-  "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+  "url": "https://example.com"
 };
 
 api.execute(query)
@@ -113,7 +113,7 @@ async function makeRequest() {
   "marginLeft": 0.4,
   "marginRight": 0.4,
   "landscape": false,
-  "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+  "url": "https://example.com"
 };
 
     try {
