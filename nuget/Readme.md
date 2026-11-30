@@ -65,7 +65,7 @@ class Program
             MarginLeft = 0.4,
             MarginRight = 0.4,
             Landscape = false,
-            Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+            Url = "https://example.com"
         };
 
         // Make the API call
@@ -134,7 +134,7 @@ public class Example
             MarginLeft = 0.4,
             MarginRight = 0.4,
             Landscape = false,
-            Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+            Url = "https://example.com"
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -171,7 +171,7 @@ public class Example
             MarginLeft = 0.4,
             MarginRight = 0.4,
             Landscape = false,
-            Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+            Url = "https://example.com"
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -213,7 +213,7 @@ public class Example
             MarginLeft = 0.4,
             MarginRight = 0.4,
             Landscape = false,
-            Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+            Url = "https://example.com"
         };
 
         try
@@ -274,7 +274,7 @@ public class Example
             MarginLeft = 0.4,
             MarginRight = 0.4,
             Landscape = false,
-            Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+            Url = "https://example.com"
         };
 
         try
@@ -320,7 +320,7 @@ var queryOptions = new WebsitetoPDFQueryOptions {
     MarginLeft = 0.4,
     MarginRight = 0.4,
     Landscape = false,
-    Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    Url = "https://example.com"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -351,7 +351,7 @@ var queryOptions = new WebsitetoPDFQueryOptions {
     MarginLeft = 0.4,
     MarginRight = 0.4,
     Landscape = false,
-    Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    Url = "https://example.com"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -374,7 +374,7 @@ var queryOptions = new WebsitetoPDFQueryOptions {
     MarginLeft = 0.4,
     MarginRight = 0.4,
     Landscape = false,
-    Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    Url = "https://example.com"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -391,7 +391,7 @@ var queryOptions = new WebsitetoPDFQueryOptions {
     MarginLeft = 0.4,
     MarginRight = 0.4,
     Landscape = false,
-    Url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    Url = "https://example.com"
 };
 
 using (var apiClient = new WebsitetoPDFAPIClient("[YOUR_API_KEY]"))

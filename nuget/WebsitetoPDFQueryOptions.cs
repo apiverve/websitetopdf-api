@@ -11,7 +11,7 @@ namespace APIVerve.API.WebsitetoPDF
     public class WebsitetoPDFQueryOptions
     {
         /// <summary>
-        /// The URL of the website to convert to PDF
+        /// The URL of the website to convert to PDF; without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
