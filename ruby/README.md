@@ -41,7 +41,7 @@ response = client.execute({
   marginLeft: 0.4,
   marginRight: 0.4,
   landscape: false,
-  url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+  url: "https://example.com"
 })
 
 # Print the response
@@ -53,7 +53,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ marginTop: 0.4, marginBottom: 0.4, marginLeft: 0.4, marginRight: 0.4, landscape: false, url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts" })
+  response = client.execute({ marginTop: 0.4, marginBottom: 0.4, marginLeft: 0.4, marginRight: 0.4, landscape: false, url: "https://example.com" })
   puts response["data"]
 rescue APIVerve::Websitetopdf::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

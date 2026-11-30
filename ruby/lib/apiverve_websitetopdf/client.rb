@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Websitetopdf::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ marginTop: 0.4, marginBottom: 0.4, marginLeft: 0.4, marginRight: 0.4, landscape: false, url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts" })
+    #   response = client.execute({ marginTop: 0.4, marginBottom: 0.4, marginLeft: 0.4, marginRight: 0.4, landscape: false, url: "https://example.com" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/websitetopdf?utm_source=ruby&utm_medium=referral&utm_content=readme
