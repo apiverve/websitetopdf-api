@@ -24,7 +24,7 @@ def call_websitetopdf_api():
     &#x27;marginLeft&#x27;: 0.4,
     &#x27;marginRight&#x27;: 0.4,
     &#x27;landscape&#x27;: false,
-    &#x27;url&#x27;: &#x27;https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts&#x27;
+    &#x27;url&#x27;: &#x27;https://example.com&#x27;
 }
 
         headers = {

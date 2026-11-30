@@ -30,7 +30,7 @@ namespace APIVerve.Examples
                 client.DefaultRequestHeaders.Add("x-api-key", API_KEY);
 
                 // Request body
-                var requestBody &#x3D; new { marginTop &#x3D; 0.4, marginBottom &#x3D; 0.4, marginLeft &#x3D; 0.4, marginRight &#x3D; 0.4, landscape &#x3D; false, url &#x3D; &quot;https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts&quot; };
+                var requestBody &#x3D; new { marginTop &#x3D; 0.4, marginBottom &#x3D; 0.4, marginLeft &#x3D; 0.4, marginRight &#x3D; 0.4, landscape &#x3D; false, url &#x3D; &quot;https://example.com&quot; };
 
                 var jsonContent = JsonSerializer.Serialize(requestBody);
                 var content = new StringContent(jsonContent, Encoding.UTF8, "application/json");

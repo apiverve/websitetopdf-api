@@ -19,7 +19,7 @@ public class BasicExample {
         parameters.put(&quot;marginLeft&quot;, 0.4);
         parameters.put(&quot;marginRight&quot;, 0.4);
         parameters.put(&quot;landscape&quot;, false);
-        parameters.put(&quot;url&quot;, &quot;https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts&quot;);
+        parameters.put(&quot;url&quot;, &quot;https://example.com&quot;);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

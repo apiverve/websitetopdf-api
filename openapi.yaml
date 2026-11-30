@@ -73,7 +73,9 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the website to convert to PDF
+                  description: >-
+                    The URL of the website to convert to PDF; without a scheme,
+                    https:// is assumed
                 marginTop:
                   type: number
                   description: The top margin of the PDF in inches from 0 to 4 (e.g., 0.4)
@@ -117,4 +119,4 @@ sampleRequest:
   marginLeft: 0.4
   marginRight: 0.4
   landscape: false
-  url: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts
+  url: https://example.com

@@ -20,7 +20,7 @@ async function callWebsitetoPDFAPI() {
     &quot;marginLeft&quot;: 0.4,
     &quot;marginRight&quot;: 0.4,
     &quot;landscape&quot;: false,
-    &quot;url&quot;: &quot;https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts&quot;
+    &quot;url&quot;: &quot;https://example.com&quot;
 };
 
     const response = await fetch(API_URL, {

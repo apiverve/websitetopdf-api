@@ -36,7 +36,7 @@ async function callWebsitetoPDFAPI() {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 };
 
         const response = await fetch('https://api.apiverve.com/v1/websitetopdf', {
@@ -70,7 +70,7 @@ curl -X POST "https://api.apiverve.com/v1/websitetopdf" \
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }'
 ```
 
