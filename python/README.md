@@ -49,7 +49,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 try:
@@ -94,7 +94,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 ```
 
@@ -149,7 +149,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 try:
@@ -177,7 +177,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 try:
@@ -218,7 +218,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 # Using context manager ensures proper cleanup
@@ -251,7 +251,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 # Debug information will be printed to console
@@ -273,7 +273,7 @@ query = {
     "marginLeft": 0.4,
     "marginRight": 0.4,
     "landscape": false,
-    "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts"
+    "url": "https://example.com"
 }
 
 try:
