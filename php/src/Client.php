@@ -15,7 +15,7 @@ use APIVerve\Websitetopdf\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['marginTop' => 0.4, 'marginBottom' => 0.4, 'marginLeft' => 0.4, 'marginRight' => 0.4, 'landscape' => false, 'url' => 'https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts']);
+ * $response = $client->execute(['marginTop' => 0.4, 'marginBottom' => 0.4, 'marginLeft' => 0.4, 'marginRight' => 0.4, 'landscape' => false, 'url' => 'https://example.com']);
  * print_r($response);
  * ```
  *

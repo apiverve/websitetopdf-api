@@ -33,7 +33,7 @@ $response = $client->execute([
     'marginLeft' => 0.4,
     'marginRight' => 0.4,
     'landscape' => false,
-    'url' => 'https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts'
+    'url' => 'https://example.com'
 ]);
 
 // Print the response
@@ -49,7 +49,7 @@ use APIVerve\Websitetopdf\Exceptions\APIException;
 use APIVerve\Websitetopdf\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['marginTop' => 0.4, 'marginBottom' => 0.4, 'marginLeft' => 0.4, 'marginRight' => 0.4, 'landscape' => false, 'url' => 'https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts']);
+    $response = $client->execute(['marginTop' => 0.4, 'marginBottom' => 0.4, 'marginLeft' => 0.4, 'marginRight' => 0.4, 'landscape' => false, 'url' => 'https://example.com']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
